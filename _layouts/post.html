@@ -30,7 +30,7 @@
 
       <header>
         <h1 class="post-title">{{ page.title | escape }}</h1>
-        <p class="post-meta">{{ page.category | escape }} &middot; {{ page.date | date: "%b %-d, %Y" }}</p>
+        <p class="post-meta">{{ page.category | escape }} &middot; {% if page.date_label %}{{ page.date_label | escape }}{% else %}{{ page.date | date: "%b %-d, %Y" }}{% endif %}</p>
       </header>
 
       <div class="post-content">

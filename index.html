@@ -1167,14 +1167,14 @@ layout: null
             </li>
 
             <li class="project-item  active" data-filter-item data-category="ai projects">
-              <a href="https://doi.org/10.1109/icoin59985.2024.10572095" target="_blank">
+              <a href="/blog/glimpse/">
 
                 <figure class="project-img">
                   <div class="project-item-icon-box">
                     <ion-icon name="eye-outline"></ion-icon>
                   </div>
 
-                  <img src="./assets/images/project-2.png" alt="Glimpse Multimodal System" loading="lazy">
+                  <img src="./assets/images/blog/glimpse/web-search.jpg" alt="Glimpse Multimodal System" loading="lazy">
                 </figure>
 
                 <h3 class="project-title">Glimpse - Multimodal Image System</h3>
@@ -1241,7 +1241,7 @@ layout: null
 
                     <span class="dot"></span>
 
-                    <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%b %-d, %Y" }}</time>
+                    <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{% if post.date_label %}{{ post.date_label | escape }}{% else %}{{ post.date | date: "%b %-d, %Y" }}{% endif %}</time>
                   </div>
 
                   <h3 class="h3 blog-item-title">{{ post.title | escape }}</h3>
