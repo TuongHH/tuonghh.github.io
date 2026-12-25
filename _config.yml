@@ -1,0 +1,5 @@
+title: Tuong Ho's Portfolio
+url: https://tuonghh.github.io
+permalink: /blog/:title/
+# Publish posts dated "today" even if GitHub's UTC clock is still on yesterday
+future: true

@@ -157,3 +157,8 @@ for (let i = 0; i < navigationLinks.length; i++) {
 
   });
 }
+
+// open a tab directly from the URL, e.g. /#blog
+for (let i = 0; i < navigationLinks.length; i++) {
+  if (location.hash === "#" + navigationLinks[i].innerHTML.toLowerCase()) navigationLinks[i].click();
+}

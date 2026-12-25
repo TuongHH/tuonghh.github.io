@@ -1,3 +1,6 @@
+---
+layout: null
+---
 <!DOCTYPE html>
 <html lang="en">
 
@@ -1223,6 +1226,34 @@
 
           <ul class="blog-posts-list">
 
+            {% for post in site.posts %}
+            <li class="blog-post-item">
+              <a href="{{ post.url }}">
+
+                <figure class="blog-banner-box">
+                  <img src="{{ post.image }}" alt="{{ post.title | escape }}" loading="lazy">
+                </figure>
+
+                <div class="blog-content">
+
+                  <div class="blog-meta">
+                    <p class="blog-category">{{ post.category | escape }}</p>
+
+                    <span class="dot"></span>
+
+                    <time datetime="{{ post.date | date: '%Y-%m-%d' }}">{{ post.date | date: "%b %-d, %Y" }}</time>
+                  </div>
+
+                  <h3 class="h3 blog-item-title">{{ post.title | escape }}</h3>
+
+                  <p class="blog-text">{{ post.excerpt | strip_html }}</p>
+
+                </div>
+
+              </a>
+            </li>
+            {% endfor %}
+
             <li class="blog-post-item">
               <a href="https://doi.org/10.32604/cmc.2025.060363" target="_blank">
 
@@ -1332,64 +1363,6 @@
                   <p class="blog-text">
                     Exploring how audio signal processing and machine learning can revolutionize 
                     beekeeping practices through automated queen bee presence detection.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#" >
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-5.jpg" alt="Multimodal AI Systems" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Innovation</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2024-03-15">Mar 15, 2024</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">Building Multimodal AI: From Theory to Practice</h3>
-
-                  <p class="blog-text">
-                    Insights from developing Glimpse, a multimodal system that transforms image collections 
-                    using vector databases and cutting-edge AI techniques.
-                  </p>
-
-                </div>
-
-              </a>
-            </li>
-
-            <li class="blog-post-item">
-              <a href="#" >
-
-                <figure class="blog-banner-box">
-                  <img src="./assets/images/blog-6.jpg" alt="Community Impact" loading="lazy">
-                </figure>
-
-                <div class="blog-content">
-
-                  <div class="blog-meta">
-                    <p class="blog-category">Community</p>
-
-                    <span class="dot"></span>
-
-                    <time datetime="2024-06-01">Jun 1, 2024</time>
-                  </div>
-
-                  <h3 class="h3 blog-item-title">From Hackathons to Research: My AI Journey</h3>
-
-                  <p class="blog-text">
-                    Reflecting on the path from student competitions to professional research, 
-                    sharing lessons learned and insights for aspiring AI researchers.
                   </p>
 
                 </div>

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ page.title | escape }} | Tuong Ho</title>
+  <meta name="description" content="{{ page.excerpt | strip_html | strip_newlines | escape }}">
+  <meta property="og:title" content="{{ page.title | escape }}">
+  <meta property="og:description" content="{{ page.excerpt | strip_html | strip_newlines | escape }}">
+  <meta property="og:type" content="article">
+  {% if page.image %}<meta property="og:image" content="{{ page.image | absolute_url }}">{% endif %}
+
+  <link rel="shortcut icon" href="/assets/images/my-avatar.ico" type="image/x-icon">
+  <link rel="stylesheet" href="/assets/css/style.css">
+  <link rel="stylesheet" href="/assets/css/post.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  {% if page.math %}<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>{% endif %}
+</head>
+
+<body>
+
+  <div class="post-page">
+    <article class="post active">
+
+      <a class="post-back" href="/#blog">&larr; Back to blog</a>
+
+      <header>
+        <h1 class="post-title">{{ page.title | escape }}</h1>
+        <p class="post-meta">{{ page.category | escape }} &middot; {{ page.date | date: "%b %-d, %Y" }}</p>
+      </header>
+
+      <div class="post-content">
+{{ content }}
+      </div>
+
+    </article>
+  </div>
+
+</body>
+
+</html>
