@@ -28,7 +28,7 @@ Artifacts are fragile. Moisture, heat and light wear them down, and handling or 
 ## How it works
 
 ![From photos to a virtual museum](/assets/images/blog/artifacts/pipeline.svg)
-*Two ways in: photos of an artifact, or pieces of a broken one.*
+*From photos of an artifact to the virtual museum.*
 
 ### Choosing the right frames
 
@@ -43,18 +43,6 @@ The system finds cracks and missing parts in the photos, then fills them in with
 
 ![Cracks on a pottery pot being repaired](/assets/images/blog/artifacts/crack-repair.jpg)
 *A 9th–11th century Kendy pot from Da Nang: original, during inpainting, and repaired.*
-
-### Putting broken pieces together
-
-When an artifact is in pieces, we work on the shape of the fragments instead:
-
-1. **Split** each fragment's surface into facets.
-2. **Describe** the shape of each facet.
-3. **Match** fragments in pairs.
-4. **Align** the matching pieces into one object.
-
-![Fragments reassembled into a vase](/assets/images/blog/artifacts/reassembly.jpg)
-*From fragments to the assembled shape and the final model.*
 
 ## The virtual museum
 
