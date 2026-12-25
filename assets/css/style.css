@@ -2055,6 +2055,19 @@ textarea.form-input::-webkit-resizer { display: none; }
   margin: 8px 0;
 }
 
+.authors {
+  color: var(--light-gray);
+  font-size: var(--fs-7);
+  font-weight: var(--fw-300);
+  line-height: 1.6;
+  margin: 0 0 4px;
+}
+
+.author-me {
+  color: var(--orange-yellow-crayola);
+  font-weight: var(--fw-600);
+}
+
 .journal-name {
   color: var(--light-gray);
   font-size: var(--fs-8);
@@ -2178,16 +2191,6 @@ textarea.form-input::-webkit-resizer { display: none; }
 @keyframes blink-caret {
   from, to { border-color: transparent; }
   50% { border-color: var(--orange-yellow-crayola); }
-}
-
-/* Floating animation for avatar */
-.avatar-box {
-  animation: float 6s ease-in-out infinite;
-}
-
-@keyframes float {
-  0%, 100% { transform: translateY(0px); }
-  50% { transform: translateY(-20px); }
 }
 
   /**
