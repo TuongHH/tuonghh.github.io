@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 580" width="1400" height="1160" font-family="Poppins, Segoe UI, Helvetica, Arial, sans-serif" role="img">
+<title>Glimpse system architecture</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d6d6d6"/></marker></defs>
+<rect width="700" height="580" rx="14" fill="#19191b"/>
+<rect x="285.0" y="19.0" width="130" height="46" rx="10" fill="#2b2b2f" stroke="#ffdb70" stroke-width="1.5"/>
+<text x="350" y="48" font-size="17" fill="#fafafa" font-weight="600" text-anchor="middle">User</text>
+<rect x="25" y="120" width="650" height="130" rx="14" fill="none" stroke="#ffdb70" stroke-opacity=".45" stroke-dasharray="6 5"/>
+<text x="39" y="142" font-size="14" fill="#ffdb70" font-weight="600" text-anchor="start">Backend</text>
+<rect x="45.0" y="165.0" width="170" height="60" rx="10" fill="#2b2b2f" stroke="#4a4a50" stroke-width="1.5"/>
+<text x="130" y="191" font-size="17" fill="#fafafa" font-weight="600" text-anchor="middle">VideoProc</text>
+<text x="130" y="213" font-size="14" fill="#9a9aa0" font-weight="400" text-anchor="middle">extract keyframes</text>
+<rect x="265.0" y="165.0" width="170" height="60" rx="10" fill="#2b2b2f" stroke="#4a4a50" stroke-width="1.5"/>
+<text x="350" y="191" font-size="17" fill="#fafafa" font-weight="600" text-anchor="middle">QueryProc</text>
+<text x="350" y="213" font-size="14" fill="#9a9aa0" font-weight="400" text-anchor="middle">enhance the query</text>
+<rect x="485.0" y="165.0" width="170" height="60" rx="10" fill="#2b2b2f" stroke="#4a4a50" stroke-width="1.5"/>
+<text x="570" y="191" font-size="17" fill="#fafafa" font-weight="600" text-anchor="middle">Metadata</text>
+<text x="570" y="213" font-size="14" fill="#9a9aa0" font-weight="400" text-anchor="middle">extract metadata</text>
+<polyline points="285,42 130,42 130,164" fill="none" stroke="#d6d6d6" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="200" y="34" font-size="14" fill="#d6d6d6" font-weight="400" text-anchor="middle">upload</text>
+<polyline points="350,65 350,164" fill="none" stroke="#d6d6d6" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="342" y="102" font-size="14" fill="#d6d6d6" font-weight="400" text-anchor="end">search</text>
+<polyline points="500,120 500,42 416,42" fill="none" stroke="#d6d6d6" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="510" y="84" font-size="14" fill="#d6d6d6" font-weight="400" text-anchor="start">results</text>
+<rect x="225" y="300" width="250" height="110" rx="14" fill="none" stroke="#ffdb70" stroke-opacity=".45" stroke-dasharray="6 5"/>
+<text x="239" y="322" font-size="14" fill="#ffdb70" font-weight="600" text-anchor="start">Inference server</text>
+<rect x="250.0" y="337.0" width="200" height="56" rx="10" fill="#2b2b2f" stroke="#4a4a50" stroke-width="1.5"/>
+<text x="350" y="371" font-size="17" fill="#fafafa" font-weight="600" text-anchor="middle">Multimodal models</text>
+<polyline points="160,225 160,365 249,365" fill="none" stroke="#d6d6d6" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="168" y="290" font-size="14" fill="#d6d6d6" font-weight="400" text-anchor="start">frames</text>
+<polyline points="350,225 350,336" fill="none" stroke="#d6d6d6" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="358" y="284" font-size="14" fill="#d6d6d6" font-weight="400" text-anchor="start">query text</text>
+<rect x="25" y="460" width="650" height="100" rx="14" fill="none" stroke="#ffdb70" stroke-opacity=".45" stroke-dasharray="6 5"/>
+<text x="39" y="482" font-size="14" fill="#ffdb70" font-weight="600" text-anchor="start">Storage</text>
+<rect x="45.0" y="491.0" width="170" height="54" rx="10" fill="#2b2b2f" stroke="#4a4a50" stroke-width="1.5"/>
+<text x="130" y="514" font-size="17" fill="#fafafa" font-weight="600" text-anchor="middle">MinIO</text>
+<text x="130" y="536" font-size="14" fill="#9a9aa0" font-weight="400" text-anchor="middle">media files</text>
+<rect x="265.0" y="491.0" width="170" height="54" rx="10" fill="#2b2b2f" stroke="#4a4a50" stroke-width="1.5"/>
+<text x="350" y="514" font-size="17" fill="#fafafa" font-weight="600" text-anchor="middle">Qdrant</text>
+<text x="350" y="536" font-size="14" fill="#9a9aa0" font-weight="400" text-anchor="middle">embeddings</text>
+<rect x="485.0" y="491.0" width="170" height="54" rx="10" fill="#2b2b2f" stroke="#4a4a50" stroke-width="1.5"/>
+<text x="570" y="514" font-size="17" fill="#fafafa" font-weight="600" text-anchor="middle">PostgreSQL</text>
+<text x="570" y="536" font-size="14" fill="#9a9aa0" font-weight="400" text-anchor="middle">metadata</text>
+<polyline points="112,225 112,490" fill="none" stroke="#d6d6d6" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="104" y="350" font-size="14" fill="#d6d6d6" font-weight="400" text-anchor="end">media</text>
+<polyline points="350,393 350,490" fill="none" stroke="#d6d6d6" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="342" y="440" font-size="14" fill="#d6d6d6" font-weight="400" text-anchor="end">store and search</text>
+<polyline points="435,518 460,518 460,440 500,440 500,251" fill="none" stroke="#d6d6d6" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="508" y="350" font-size="14" fill="#d6d6d6" font-weight="400" text-anchor="start">matches</text>
+<polyline points="600,225 600,490" fill="none" stroke="#d6d6d6" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="608" y="350" font-size="14" fill="#d6d6d6" font-weight="400" text-anchor="start">metadata</text>
+</svg>

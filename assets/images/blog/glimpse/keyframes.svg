@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 420" width="1400" height="840" font-family="Poppins, Segoe UI, Helvetica, Arial, sans-serif" role="img">
+<title>Keyframe extraction</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d6d6d6"/></marker></defs>
+<rect width="700" height="420" rx="14" fill="#19191b"/>
+<text x="42" y="34" font-size="16" fill="#fafafa" font-weight="600" text-anchor="start">1. Video frames</text>
+<rect x="42" y="46" width="38" height="28" rx="4" fill="#77777d" fill-opacity="1"/>
+<rect x="86" y="46" width="38" height="28" rx="4" fill="#77777d" fill-opacity="1"/>
+<rect x="130" y="46" width="38" height="28" rx="4" fill="#77777d" fill-opacity="1"/>
+<rect x="174" y="46" width="38" height="28" rx="4" fill="#77777d" fill-opacity="1"/>
+<rect x="218" y="46" width="38" height="28" rx="4" fill="#77777d" fill-opacity="1"/>
+<rect x="262" y="46" width="38" height="28" rx="4" fill="#77777d" fill-opacity="1"/>
+<rect x="306" y="46" width="38" height="28" rx="4" fill="#77777d" fill-opacity="1"/>
+<rect x="350" y="46" width="38" height="28" rx="4" fill="#77777d" fill-opacity="1"/>
+<rect x="394" y="46" width="38" height="28" rx="4" fill="#77777d" fill-opacity="1"/>
+<rect x="438" y="46" width="38" height="28" rx="4" fill="#77777d" fill-opacity="1"/>
+<rect x="482" y="46" width="38" height="28" rx="4" fill="#77777d" fill-opacity="1"/>
+<rect x="526" y="46" width="38" height="28" rx="4" fill="#77777d" fill-opacity="1"/>
+<rect x="570" y="46" width="38" height="28" rx="4" fill="#77777d" fill-opacity="1"/>
+<rect x="614" y="46" width="38" height="28" rx="4" fill="#77777d" fill-opacity="1"/>
+<polyline points="350,82 350,112" fill="none" stroke="#d6d6d6" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="362" y="102" font-size="14" fill="#ffdb70" font-weight="600" text-anchor="start">TransNetV2</text>
+<text x="42" y="134" font-size="16" fill="#fafafa" font-weight="600" text-anchor="start">2. Split into shots</text>
+<rect x="42" y="146" width="38" height="28" rx="4" fill="#5b8def" fill-opacity="1"/>
+<rect x="86" y="146" width="38" height="28" rx="4" fill="#5b8def" fill-opacity="1"/>
+<rect x="130" y="146" width="38" height="28" rx="4" fill="#5b8def" fill-opacity="1"/>
+<rect x="174" y="146" width="38" height="28" rx="4" fill="#5b8def" fill-opacity="1"/>
+<rect x="218" y="146" width="38" height="28" rx="4" fill="#5b8def" fill-opacity="1"/>
+<rect x="262" y="146" width="38" height="28" rx="4" fill="#4fb286" fill-opacity="1"/>
+<rect x="306" y="146" width="38" height="28" rx="4" fill="#4fb286" fill-opacity="1"/>
+<rect x="350" y="146" width="38" height="28" rx="4" fill="#4fb286" fill-opacity="1"/>
+<rect x="394" y="146" width="38" height="28" rx="4" fill="#4fb286" fill-opacity="1"/>
+<rect x="438" y="146" width="38" height="28" rx="4" fill="#e0885a" fill-opacity="1"/>
+<rect x="482" y="146" width="38" height="28" rx="4" fill="#e0885a" fill-opacity="1"/>
+<rect x="526" y="146" width="38" height="28" rx="4" fill="#e0885a" fill-opacity="1"/>
+<rect x="570" y="146" width="38" height="28" rx="4" fill="#e0885a" fill-opacity="1"/>
+<rect x="614" y="146" width="38" height="28" rx="4" fill="#e0885a" fill-opacity="1"/>
+<path d="M42 182v6H256v-6" fill="none" stroke="#9a9aa0"/>
+<text x="149.0" y="204" font-size="14" fill="#9a9aa0" font-weight="400" text-anchor="middle">shot 1</text>
+<path d="M262 182v6H432v-6" fill="none" stroke="#9a9aa0"/>
+<text x="347.0" y="204" font-size="14" fill="#9a9aa0" font-weight="400" text-anchor="middle">shot 2</text>
+<path d="M438 182v6H652v-6" fill="none" stroke="#9a9aa0"/>
+<text x="545.0" y="204" font-size="14" fill="#9a9aa0" font-weight="400" text-anchor="middle">shot 3</text>
+<polyline points="350,212 350,240" fill="none" stroke="#d6d6d6" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="362" y="232" font-size="14" fill="#ffdb70" font-weight="600" text-anchor="start">CLIP features + HDBSCAN</text>
+<text x="42" y="264" font-size="16" fill="#fafafa" font-weight="600" text-anchor="start">3. Group similar frames</text>
+<ellipse cx="150" cy="315" rx="80" ry="34" fill="#5b8def" fill-opacity=".1" stroke="#5b8def" stroke-dasharray="4 4"/>
+<circle cx="100" cy="307" r="6" fill="#5b8def" fill-opacity=".55"/>
+<circle cx="120" cy="309" r="6" fill="#5b8def" fill-opacity=".55"/>
+<circle cx="140" cy="303" r="6" fill="#5b8def" fill-opacity=".55"/>
+<circle cx="160" cy="323" r="6" fill="#5b8def" fill-opacity=".55"/>
+<circle cx="180" cy="312" r="6" fill="#5b8def" fill-opacity=".55"/>
+<circle cx="200" cy="315" r="6" fill="#5b8def" fill-opacity=".55"/>
+<circle cx="150" cy="315" r="9" fill="#5b8def" stroke="#ffdb70" stroke-width="3"/>
+<ellipse cx="350" cy="315" rx="80" ry="34" fill="#4fb286" fill-opacity=".1" stroke="#4fb286" stroke-dasharray="4 4"/>
+<circle cx="300" cy="304" r="6" fill="#4fb286" fill-opacity=".55"/>
+<circle cx="320" cy="302" r="6" fill="#4fb286" fill-opacity=".55"/>
+<circle cx="340" cy="302" r="6" fill="#4fb286" fill-opacity=".55"/>
+<circle cx="360" cy="300" r="6" fill="#4fb286" fill-opacity=".55"/>
+<circle cx="380" cy="312" r="6" fill="#4fb286" fill-opacity=".55"/>
+<circle cx="400" cy="317" r="6" fill="#4fb286" fill-opacity=".55"/>
+<circle cx="350" cy="315" r="9" fill="#4fb286" stroke="#ffdb70" stroke-width="3"/>
+<ellipse cx="550" cy="315" rx="80" ry="34" fill="#e0885a" fill-opacity=".1" stroke="#e0885a" stroke-dasharray="4 4"/>
+<circle cx="500" cy="329" r="6" fill="#e0885a" fill-opacity=".55"/>
+<circle cx="520" cy="309" r="6" fill="#e0885a" fill-opacity=".55"/>
+<circle cx="540" cy="325" r="6" fill="#e0885a" fill-opacity=".55"/>
+<circle cx="560" cy="324" r="6" fill="#e0885a" fill-opacity=".55"/>
+<circle cx="580" cy="301" r="6" fill="#e0885a" fill-opacity=".55"/>
+<circle cx="600" cy="307" r="6" fill="#e0885a" fill-opacity=".55"/>
+<circle cx="550" cy="315" r="9" fill="#e0885a" stroke="#ffdb70" stroke-width="3"/>
+<circle cx="218" cy="386" r="8" fill="none" stroke="#ffdb70" stroke-width="3"/>
+<text x="236" y="391" font-size="15" fill="#d6d6d6" font-weight="400" text-anchor="start">frame kept to represent its group</text>
+</svg>
