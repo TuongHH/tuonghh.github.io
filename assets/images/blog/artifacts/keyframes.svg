@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 300" width="1400" height="600" font-family="Poppins, Segoe UI, Helvetica, Arial, sans-serif" role="img">
+<title>Choosing keyframes from a video</title>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d6d6d6"/></marker></defs>
+<rect width="700" height="300" rx="14" fill="#19191b"/>
+<rect x="32" y="30" width="196" height="150" rx="10" fill="#2b2b2f" stroke="#4a4a50" stroke-width="1.5"/>
+<text x="130" y="62" font-size="17" fill="#fafafa" font-weight="600" text-anchor="middle">1. Find candidates</text>
+<text x="130" y="94" font-size="14" fill="#d6d6d6" font-weight="400" text-anchor="middle">frame difference</text>
+<text x="130" y="122" font-size="14" fill="#d6d6d6" font-weight="400" text-anchor="middle">smoothing</text>
+<text x="130" y="150" font-size="14" fill="#d6d6d6" font-weight="400" text-anchor="middle">biggest change per window</text>
+<rect x="252" y="30" width="196" height="150" rx="10" fill="#2b2b2f" stroke="#4a4a50" stroke-width="1.5"/>
+<text x="350" y="62" font-size="17" fill="#fafafa" font-weight="600" text-anchor="middle">2. Group similar</text>
+<text x="350" y="94" font-size="14" fill="#d6d6d6" font-weight="400" text-anchor="middle">scale to grayscale</text>
+<text x="350" y="122" font-size="14" fill="#d6d6d6" font-weight="400" text-anchor="middle">cosine transform</text>
+<text x="350" y="150" font-size="14" fill="#d6d6d6" font-weight="400" text-anchor="middle">HDBSCAN clusters</text>
+<rect x="472" y="30" width="196" height="150" rx="10" fill="#2b2b2f" stroke="#4a4a50" stroke-width="1.5"/>
+<text x="570" y="62" font-size="17" fill="#fafafa" font-weight="600" text-anchor="middle">3. Keep the best</text>
+<text x="570" y="94" font-size="14" fill="#d6d6d6" font-weight="400" text-anchor="middle">brightness score</text>
+<text x="570" y="122" font-size="14" fill="#d6d6d6" font-weight="400" text-anchor="middle">sharpness score</text>
+<text x="570" y="150" font-size="14" fill="#d6d6d6" font-weight="400" text-anchor="middle">one frame per group</text>
+<polyline points="229,105 251,105" fill="none" stroke="#d6d6d6" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#a)"/>
+<polyline points="449,105 471,105" fill="none" stroke="#d6d6d6" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#a)"/>
+<rect x="240.0" y="225.0" width="220" height="50" rx="10" fill="#2b2b2f" stroke="#ffdb70" stroke-width="1.5"/>
+<text x="350" y="256" font-size="17" fill="#fafafa" font-weight="600" text-anchor="middle">Final keyframes</text>
+<polyline points="570,181 570,250 461,250" fill="none" stroke="#d6d6d6" stroke-width="1.8" stroke-linejoin="round" marker-end="url(#a)"/>
+</svg>

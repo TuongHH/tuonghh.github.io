@@ -74,6 +74,14 @@
 
 .post-content video { max-height: 640px; }
 
+.post-content iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  border-radius: 14px;
+}
+
 /* An italic line right under an image is its caption */
 .post-content :is(img + em, figcaption) {
   display: block;

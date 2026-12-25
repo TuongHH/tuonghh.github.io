@@ -2105,17 +2105,18 @@ textarea.form-input::-webkit-resizer { display: none; }
   border: 1px solid rgba(34, 197, 94, 0.3);
 }
 
-.status.journal {
-  background-color: rgba(96, 165, 250, 0.2);
-  color: #60a5fa;
-  border: 1px solid rgba(96, 165, 250, 0.3);
+.status.journal,
+.status.conference {
+  padding: 0;
+  background: none;
+  font-weight: var(--fw-400);
+  text-transform: none;
+  letter-spacing: normal;
 }
 
-.status.conference {
-  background-color: rgba(192, 132, 252, 0.2);
-  color: #c084fc;
-  border: 1px solid rgba(192, 132, 252, 0.3);
-}
+.status.journal { color: hsl(213, 30%, 72%); }
+
+.status.conference { color: hsl(270, 22%, 75%); }
 
 .status.under-review {
   background-color: rgba(251, 191, 36, 0.2);
