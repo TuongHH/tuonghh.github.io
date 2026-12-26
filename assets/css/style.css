@@ -773,14 +773,7 @@ main {
 
 .modal-img-wrapper > img { display: none; }
 
-.modal-title { margin-bottom: 4px; }
-
-.modal-content time {
-  font-size: var(--fs-6);
-  color: var(--light-gray-70);
-  font-weight: var(--fw-300);
-  margin-bottom: 10px;
-}
+.modal-title { margin-bottom: 10px; }
 
 .modal-content p {
   color: var(--light-gray);
